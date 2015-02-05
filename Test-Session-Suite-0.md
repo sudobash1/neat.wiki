@@ -28,3 +28,23 @@
 **Postcondition**: The browser displays the Google Fusion Table storing the data used for the product. Affirm that there are columns for; Year, CS, EE, ME, and CE. Also affirm that there are NUMBER_OF_ROWS rows filled with data.
 
 ----
+
+**Test Case Number**: G-0-01.
+
+**Author**: Chandler Underwood.
+
+**Name**: "TBD"
+
+**Purpose**: TBD.
+
+**Precondition**: TBD.
+
+**Steps**: 
+
+1. TBD.
+2. TBD.
+3. TBD.
+
+**Postcondition**: TBD.
+
+----
