@@ -23,7 +23,7 @@
 **Steps**: 
 
 1. Open the Google Chrome Browser. 
-1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1Ja8meksUOpJsdYRu-ZWAFW7mgeNkxpNikrjuTMBa. The browser should display: PLACE IMAGE HERE ONCE DATA IS IN TABLE
+1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=19OmeFKjr6yVPNLqJn8it05u-uvTD1ggKjDxfJYpd#rows:id=1. The browser should display: PLACE IMAGE HERE ONCE DATA IS IN TABLE
 
 **Postcondition**: The browser displays the Google Fusion Table storing the data used for the product. Affirm that there are columns for; Year, CS, EE, ME, and CE. Also affirm that there are NUMBER_OF_ROWS rows filled with data.
 
