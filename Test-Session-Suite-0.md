@@ -34,18 +34,18 @@
 
 **Author**: Chandler Underwood.
 
-**Name**: "TBD"
+**Name**: "Line Chart Test"
 
-**Purpose**: TBD.
+**Purpose**: This test verifies that the project contains a simple HTML file and JavaScript file that query the fusion table and display a line chart using the data. Note that this data is not final and simply a placeholder until the real data is procured from Dr. VanDeGrift and Dr. Vegdahl.
 
-**Precondition**: TBD.
+**Precondition**: The computer is turned on, has Google Chrome installed, has an active connection to the internet.
 
 **Steps**: 
 
-1. TBD.
-2. TBD.
-3. TBD.
+1. Open the file ~/index.html in the Google Chrome browser. The following chart should be displayed: ![An Example Line Chart](https://dl-web.dropbox.com/get/Software%20Engineering%20Project/Line%20Chart%20Example.JPG?_subject_uid=165191029&w=AAAwyuqf4oA46JYbXZ2B4hdh7SdPO7g9-cqnzinWdAU13Q)
 
-**Postcondition**: TBD.
+2. Hovering over a point on the line chart that matches up with a date on the x-axis a callout box will appear with a date and a number of degrees.
+
+**Postcondition**: Any of the data points shown in callout boxes from the last step may be cross referenced with the Fusion Table from the first test to make sure all of the data is valid and matching with the database.
 
 ----
