@@ -42,7 +42,8 @@
 
 **Steps**: 
 
-1. Open the file ~/index.html in the Google Chrome browser. The following chart should be displayed: ![An Example Line Chart](https://dl-web.dropbox.com/get/Software%20Engineering%20Project/Line%20Chart%20Example.png?_subject_uid=165191029&w=AAAaJQbV4d_HlOh2t2xBcfv6deTEh7584NTKLL5i_MeIIA)
+1. Open the file ~/index.html in the Google Chrome browser. The following chart should be displayed: ![Example Chart]
+(https://dl-web.dropbox.com/get/Software%20Engineering%20Project/Line%20Chart%20Example.png?_subject_uid=165191029&w=AAAaJQbV4d_HlOh2t2xBcfv6deTEh7584NTKLL5i_MeIIA)
 
 2. Hovering over a point on the line chart that matches up with a date on the x-axis a callout box will appear with a date and a number of degrees.
 
