@@ -49,3 +49,5 @@
 **Postcondition**: Any of the data points shown in callout boxes from the last step may be cross referenced with the Fusion Table from the first test to make sure all of the data is valid and matching with the database.
 
 ----
+
+Based on: https://github.com/crenshaw/thelibrarians/wiki/Test-Session-Suite-0
