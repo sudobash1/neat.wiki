@@ -23,7 +23,7 @@
 **Steps**: 
 
 1. Open the Google Chrome Browser. 
-1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=19OmeFKjr6yVPNLqJn8it05u-uvTD1ggKjDxfJYpd#rows:id=1. The browser should display: ![The Shiley Disciplines Google Fusion Table](https://photos-6.dropbox.com/t/2/AAB1ewpkcYTbIW6R5sfTZ2fs-BkjpCXIJt1xer7-44cy9A/12/165191029/png/1024x768/3/1423425600/0/2/Fusion%20Table%20Screengrab.png/CPW64k4gASACIAMoASgC/ozADrXTI8VI-tqbEKiFCXUa0i1QmDMlLjRMZgTJQTiY)
+1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=19OmeFKjr6yVPNLqJn8it05u-uvTD1ggKjDxfJYpd#rows:id=1. The browser should display "shiley_egr_enrollment" with data
 
 
 **Postcondition**: The browser displays the Google Fusion Table storing the data used for the product. Affirm that there are columns for; Year, CS, EE, ME, and CE. NOTE: The number of rows of data is subject to change by the time of Test Session 0.
