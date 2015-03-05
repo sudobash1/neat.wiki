@@ -23,7 +23,7 @@
 **Steps**: 
 
 1. Open the Google Chrome Browser. 
-1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=19OmeFKjr6yVPNLqJn8it05u-uvTD1ggKjDxfJYpd#rows:id=1. The browser should display "shiley_egr_enrollment" with data
+1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1IZjUJRBNObS2hIUrCW44zTaLvvS8RgFSOmBT3vBR#rows:id=1 The browser should display "shiley_egr_enrollment" with data
 
 
 **Postcondition**: The browser displays the Google Fusion Table storing the data used for the product. Affirm that there are columns for; Year, CS, EE, ME, and CE. NOTE: The number of rows of data is subject to change by the time of Test Session 0.
