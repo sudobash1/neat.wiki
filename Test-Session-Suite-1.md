@@ -4,7 +4,7 @@
 
 ### Setup Information
 
-1. Visit the repository for the project located at: https://github.com/sudobash1/cs441-disciplines.
+1. Visit the testing branch of the repository for the project located at: https://github.com/sudobash1/cs441-disciplines/tree/testing.
 1. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
 1. Unzip the file, 'cs441-disciplines-master.zip' downloaded in the previous step at a location of your choice. The chosen location shall be referred to as ~ from now on.
 
