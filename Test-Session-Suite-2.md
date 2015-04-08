@@ -4,9 +4,7 @@
 
 ### Setup Information
 
-1. Visit the testing branch of the repository for the project located at: https://github.com/sudobash1/cs441-disciplines/tree/testing.
-1. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
-1. Unzip the file, 'cs441-disciplines-master.zip' downloaded in the previous step at a location of your choice. The chosen location shall be referred to as ~ from now on.
+1. Open your browser of choice and visit the URL http://sudobash1.github.io/neat/
 
 ### Tests
 
@@ -22,12 +20,12 @@
 
 **Steps**: 
 
-1. Open ~/index.html
+1. Visit http://sudobash1.github.io/neat/
 2. Observe the graph, all 4 majors should be charted in different colors. Note the two tabs at the top of the web page.
-3. Select the "Student-Professor Ratio vs. Time" tab at the top of the page.
+3. Select the "CS Student and Faculty over time" tab at the top of the page.
 
 
-**Postcondition**: The browser displays a new chart graphing the ratio of CS Students to CS Professors over time. The major selection boxes should have also been replaced. 
+**Postcondition**: The browser displays a new view that shows the text "Nothing to see here! Move along...". 
 
 ----
 
@@ -43,13 +41,13 @@
 
 **Steps**: 
 
-1. Open ~/index.html
-2. Make sure the "Student enrollment over time" tab is selected at the top of the page.
+1. Visit http://sudobash1.github.io/neat/
+2. Make sure the "CS & EGR Enrollment over time" tab is selected at the top of the page.
 3. Observe the graph, all 4 majors should be charted in different colors. Note the current colors that each major is graphed in.
 4. Deselect Computer Science, Mechanical Engineering, and Electrical Engineering.
 
 
-**Postcondition**: Civil Engineering should remain graphed in COLOR. This test may be repeated for any major to check that each major is only graphed in one color, no matter the order it is added or removed from the graph.
+**Postcondition**: Civil Engineering should remain graphed in Gray. This test may be repeated for any major to check that each major is only graphed in one color, no matter the order it is added or removed from the graph. EE is green, CS is blue, and ME is red.
  
 ----
 
@@ -66,10 +64,10 @@
 
 **Steps**: 
 
-1. Open ~/index.html
-2. Make sure the "Student enrollment over time" tab is selected at the top of the page.
-3. Observe the graph, all 4 majors should be charted in different colors. Note the max Y-Axis value of VAL.
-4. Deselect SOME MAJORS.
+1. Visit http://sudobash1.github.io/neat/
+2. Make sure the "CS & EGR enrollment over time" tab is selected at the top of the page.
+3. Observe the graph, all 4 majors should be charted in different colors. Note the max Y-Axis value of 280.
+4. Deselect any majors of your choice.
 
 
-**Postcondition**: The Y-Axis' max value is still VAL.
+**Postcondition**: The Y-Axis' max value is still 280.
